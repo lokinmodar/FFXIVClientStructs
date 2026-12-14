@@ -12,11 +12,9 @@ public unsafe partial struct PadDeviceInterface {
     [VirtualFunction(1)]
     public partial bool Initialize(SystemConfig* systemConfig, bool a3);
 
+    /// <param name="realFrameDeltaTime">Elapsed time since the previous frame, in seconds.</param>
     [VirtualFunction(2)]
-    public partial void Update();
-
-    [VirtualFunction(2), Obsolete("Use Update")]
-    public partial nint Poll();
+    public partial void Update(float realFrameDeltaTime);
 
     [VirtualFunction(3)]
     public partial void Deinitialize();

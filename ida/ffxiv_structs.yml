@@ -20818,6 +20818,8 @@ structs:
     parameters:
     - type: Client::System::Input::PadDeviceInterface*
       name: this
+    - type: float
+      name: realFrameDeltaTime
   - name: Deinitialize
     offset: 24
     return_type: void
@@ -143029,6 +143031,8 @@ structs:
     parameters:
     - type: Client::System::Input::PadDevice*
       name: this
+    - type: float
+      name: realFrameDeltaTime
   - name: Deinitialize
     offset: 24
     return_type: void
